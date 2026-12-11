@@ -4,6 +4,7 @@
       <stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/>
       <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.9"/>
     </linearGradient>
+    <clipPath id="av"><circle cx="972" cy="365" r="24"/></clipPath>
   </defs>
   <rect width="1280" height="400" rx="28" fill="#0B0F14"/>
   <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
@@ -36,5 +37,7 @@
     <text x="1048" y="317" text-anchor="middle">every licence checked</text>
   </g>
 
+  <image href="avatar.jpg" x="948" y="341" width="48" height="48" clip-path="url(#av)" preserveAspectRatio="xMidYMid slice"/>
+  <circle cx="972" cy="365" r="24" fill="none" stroke="#2DD4BF" stroke-width="2.5"/>
   <text x="1220" y="372" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#9BA7B4">by <tspan fill="#F0F6FC" font-weight="700">@AwesomeDatWork</tspan></text>
 </svg>

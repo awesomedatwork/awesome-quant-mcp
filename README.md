@@ -150,6 +150,17 @@ Open-source backtesting and execution engines with a CLI or Python API an agent 
 - Anything that ships keys, gets around a paid service's terms, or promises profit.
 - `mementum/backtrader` and `quantopian/pyfolio`: well known, but no push since 2024 and 2023.
 
+## 👤 Who maintains this
+
+<a href="https://x.com/AwesomeDatWork"><img src="assets/avatar-round.png" alt="dat, @AwesomeDatWork" width="96" align="left"></a>
+
+**dat** · [@AwesomeDatWork](https://x.com/AwesomeDatWork) · [YouTube](https://www.youtube.com/@AwesomeDatWork)
+
+Engineer. Systematic infrastructure in quant and AI.
+I list what I read, mark what I ran, and post the results, good or bad.
+
+<br clear="left"/>
+
 ## 🙌 Contribute
 
 Found a server, a skill set or a mistake? See [CONTRIBUTING.md](CONTRIBUTING.md). One entry per pull request, with the licence as GitHub reports it. No affiliate or referral links.
