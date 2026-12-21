@@ -90,6 +90,7 @@ All 35 entries are `read` as of **2026-12-11**. None is `ran` yet. Star counts a
 |---|---|---|---:|---|
 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | Alpaca's official server: trading and market data | MIT | 1,172 | `read` |
 | [QuantConnect/mcp-server](https://github.com/QuantConnect/mcp-server) | QuantConnect's official hosted endpoint | Apache-2.0 | 91 | `read` |
+| [Desmath3/metatrader-mcp](https://github.com/Desmath3/metatrader-mcp) | Open-source stdio client for Tickwire's hosted MT4 and MT5 API | MIT | 4 | `read` |
 | [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) | Fundamentals, prices and news from Financial Datasets. Last push 2025-06 | MIT | 2,333 | `read` |
 | [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) | Massive.com market data API | MIT | 405 | `read` |
 | [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) | SEC EDGAR filings and financials | AGPL-3.0 | 395 | `read` |
