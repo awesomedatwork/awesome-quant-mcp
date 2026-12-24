@@ -98,6 +98,7 @@ All 35 entries are `read` as of **2026-12-11**. None is `ran` yet. Star counts a
 | [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) | Stock analysis and backtests. Uses unofficial Yahoo data access | MIT | 744 | `read` |
 | [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) | SQL over ClickHouse, for tick and bar stores | Apache-2.0 | 927 | `read` |
 | [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) | DuckDB and MotherDuck analytics | MIT | 547 | `read` |
+| [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) | Keyless remote MCP server for Korean stock settled closes (KOSPI/KOSDAQ/KONEX), DART filing receipt times, and financials | MIT | 6 | `read` |
 
 ## 🧠 Agent skills
 
