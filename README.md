@@ -98,6 +98,7 @@ All 35 entries are `read` as of **2026-12-11**. None is `ran` yet. Star counts a
 | [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) | Stock analysis and backtests. Uses unofficial Yahoo data access | MIT | 744 | `read` |
 | [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) | SQL over ClickHouse, for tick and bar stores | Apache-2.0 | 927 | `read` |
 | [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) | DuckDB and MotherDuck analytics | MIT | 547 | `read` |
+| [Desmath3/metatrader-mcp](https://github.com/Desmath3/metatrader-mcp) | Hosted MT4 and MT5 terminal access via MCP, REST and WebSocket | MIT | 0 | `read` |
 
 ## 🧠 Agent skills
 
