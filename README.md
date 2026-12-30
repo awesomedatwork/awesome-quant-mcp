@@ -10,9 +10,9 @@
 <br/>
 
 [![Stars](https://img.shields.io/github/stars/awesomedatwork/awesome-quant-mcp?style=flat-square&logo=github&color=0F9488)](https://github.com/awesomedatwork/awesome-quant-mcp/stargazers)
-[![Entries](https://img.shields.io/badge/entries-35-0F9488?style=flat-square)](#-mcp-servers)
+[![Entries](https://img.shields.io/badge/entries-36-0F9488?style=flat-square)](#-mcp-servers)
 [![Checked](https://img.shields.io/badge/checked-2026--12--11-0F9488?style=flat-square)](#-how-entries-are-checked)
-[![Ran](https://img.shields.io/badge/ran_by_hand-0_of_35-57606A?style=flat-square)](#-how-entries-are-checked)
+[![Ran](https://img.shields.io/badge/ran_by_hand-0_of_36-57606A?style=flat-square)](#-how-entries-are-checked)
 [![License](https://img.shields.io/badge/license-CC_BY_4.0-1F2328?style=flat-square)](LICENSE)
 
 [![Follow @AwesomeDatWork](https://img.shields.io/badge/Follow-@AwesomeDatWork-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=AwesomeDatWork)
@@ -80,7 +80,7 @@ flowchart LR
 | `read` | The README was read, and the GitHub API confirmed the repository exists, is not archived, and carries the licence shown. |
 | `ran` | It was installed and used by hand. The entry links to notes on what happened. |
 
-All 35 entries are `read` as of **2026-12-11**. None is `ran` yet. Star counts are from the same date and will drift.
+All 36 entries are `read` (the last entry was added and checked on 2026-12-30). None is `ran` yet. Star counts are from the same date and will drift.
 
 ---
 
@@ -98,6 +98,7 @@ All 35 entries are `read` as of **2026-12-11**. None is `ran` yet. Star counts a
 | [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) | Stock analysis and backtests. Uses unofficial Yahoo data access | MIT | 744 | `read` |
 | [ClickHouse/mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) | SQL over ClickHouse, for tick and bar stores | Apache-2.0 | 927 | `read` |
 | [motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) | DuckDB and MotherDuck analytics | MIT | 547 | `read` |
+| [wangdada8208/finhot-mcp](https://github.com/wangdada8208/finhot-mcp) | Bilingual China and global financial news, hot stories, event timelines and daily dashboards | MIT | 0 | `read` |
 
 ## 🧠 Agent skills
 
